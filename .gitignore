@@ -1,0 +1,22 @@
+# Python cache files (recreated automatically)
+__pycache__/
+*.pyc
+
+# Jupyter autosave backups
+.ipynb_checkpoints/
+
+# Old zipped copies of the package at the top of the repo
+# (the leading / keeps crypto424/disengagement/source_archive.zip tracked)
+/*.zip
+
+# Local outputs written when the notebook runs outside Colab
+group_outputs/
+
+# Secrets: never commit tokens or keys
+.env
+*.env
+secrets*
+*credentials*.json
+
+# macOS folder metadata
+.DS_Store
