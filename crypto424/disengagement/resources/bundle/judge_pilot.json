@@ -1,0 +1,104 @@
+{
+  "annotation_task": "community_connection",
+  "reference_split": "heldout",
+  "resolved_human_examples": 60,
+  "classification_report": {
+    "positive": {
+      "precision": 0.6842105263157895,
+      "recall": 0.37142857142857144,
+      "f1-score": 0.48148148148148145,
+      "support": 35.0
+    },
+    "negative": {
+      "precision": 0.6923076923076923,
+      "recall": 0.75,
+      "f1-score": 0.72,
+      "support": 12.0
+    },
+    "neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "unclear": {
+      "precision": 0.5,
+      "recall": 0.07692307692307693,
+      "f1-score": 0.13333333333333333,
+      "support": 13.0
+    },
+    "accuracy": 0.38333333333333336,
+    "macro avg": {
+      "precision": 0.4691295546558705,
+      "recall": 0.2995879120879121,
+      "f1-score": 0.33370370370370367,
+      "support": 60.0
+    },
+    "weighted avg": {
+      "precision": 0.6459176788124156,
+      "recall": 0.38333333333333336,
+      "f1-score": 0.4537530864197531,
+      "support": 60.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      13,
+      2,
+      20,
+      0
+    ],
+    [
+      1,
+      9,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      2,
+      5,
+      1
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "positive",
+    "negative",
+    "neutral",
+    "unclear"
+  ],
+  "interpretation": "Stratified pilot evaluation against human reference, not population accuracy or a causal result.",
+  "classes_without_human_support": [
+    "neutral"
+  ],
+  "run_config": {
+    "provider": "Groq",
+    "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+    "model_requested": "openai/gpt-oss-120b",
+    "reasoning_effort": "low",
+    "temperature": 0,
+    "max_completion_tokens": 2048,
+    "tools_enabled": false,
+    "prompt_sha256": "8b56599dd6f0348237a9aedefe6851181d01e88ea6a24e5988e30dbed10968fb",
+    "schema_sha256": "d961acf2ce983eaf35ad6572656283d85529fddd39db1703eba752f1f5c0b099",
+    "all_reply_inputs_sha256": "075a5243465d39e2958b98970f17e5cc69990c796c96c69a7577756dffea39e1",
+    "labels": [
+      "positive",
+      "negative",
+      "neutral",
+      "unclear"
+    ],
+    "qualifying_reply_count": 1076,
+    "validation_policy": {
+      "version": 1,
+      "max_attempts": 3,
+      "failure": "runner_abstention_unclear_for_human_review"
+    }
+  }
+}

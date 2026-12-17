@@ -1,0 +1,317 @@
+{
+ "original_main_sha256": "a4e428ffe4a2d04ecff6442fe69a3a3958343d91fca711414d831a387f593adf",
+ "preserved_group_modules": {
+  "fetch.py": "627ebb78d833aa7dcde345c9839a09f7525d16f34a39bb78c041fff4433018bb",
+  "cohorts.py": "aaf46a7ffa4ce2121101e2a09eee5f505f85f3259837f88794dac69801cf9bce",
+  "social.py": "522f2d6e88366bc04be1795ce6d1ad6853d54bce67c333c2a7d208cc5f00aa49",
+  "config.py": "31c3c6734b05bd05aa1658b5402c53e73cb61b23224a331d8dc39b14b73331f8",
+  "timeutil.py": "b1ab52e1b27118b26386db7d099e8c35168a542dcf13151f64544d88eac3008e",
+  "__init__.py": "b4b558191693bc469139c23c1b59f81c5b5dc4a4e9f0c8ffe6c24fb1166bcff6",
+  "plots.py": "6281a5dbf06d98530c24e9d09e4eb3620a2ab0d5d4692848ac9c7c0278ed98fb",
+  "retention.py": "9d3801b0fb2c57bb12f5660b4ecb7f3a55e8eeac36edacfba6e2d00b548b88f0",
+  "causal.py": "e9505d8bc03ac2984050ad9d9a7b2730dc5deb3c0286613d0bcd67b04a1857b8",
+  "placebo.py": "cd97333db076bcec96772c2032bd1b541d9140d5c009fb1c37abb916bb61a1aa",
+  "prices.py": "7cde11adbff0513c4fdfe20d7e95bde539f220b010ed1c09698166f25b6f5dd0"
+ },
+ "adapted_pipeline_modules": [
+  {
+   "source": "pipeline/analyze.py",
+   "destination": "crypto424/disengagement/analyze.py",
+   "original_sha256": "fc23d49c076b648d205c2418bd5a24ca7db64a95500ec7449365e3e7d2bfbbe4",
+   "integrated_sha256": "da023f4960f26d58d978e75b6f5d502caa15b86e661a728fcdc888d5e419f8d1"
+  },
+  {
+   "source": "pipeline/binary_community_analysis.py",
+   "destination": "crypto424/disengagement/binary_community_analysis.py",
+   "original_sha256": "4aebb52b069c7322102d798ca16841e42ed0bde8bcbea2546234a8c9990f35ef",
+   "integrated_sha256": "60aff56ed55daa1e800e64892d73f634c463ad79339764394a708fe435ac23c1"
+  },
+  {
+   "source": "pipeline/build_causal_dataset.py",
+   "destination": "crypto424/disengagement/build_causal_dataset.py",
+   "original_sha256": "3f3a79bb7c0d3e9d40673b98a83a843f60cbc2f4dc5d37a622a2eed4bc2dd53b",
+   "integrated_sha256": "b87e2a9f2ea2ffb75a0a4defc0d10bad8721f17a1b19e511afbf50a849656411"
+  },
+  {
+   "source": "pipeline/causal_market.py",
+   "destination": "crypto424/disengagement/causal_market.py",
+   "original_sha256": "52cdae476b135fb80711f63de51ec589cc0226476018eedbb1956cc0cd7c5216",
+   "integrated_sha256": "0036463b9413107528cb26115af95db214c0332cfbb3b140c392656af8a10d65"
+  },
+  {
+   "source": "pipeline/causal_ml.py",
+   "destination": "crypto424/disengagement/causal_ml.py",
+   "original_sha256": "d5a5e042c08ed69511c5ba42ee074bfb6f29e6632e3542f9206eb46bc232b1f2",
+   "integrated_sha256": "862dbfafe5cc55ff4c0352a747e93c6127a8455d4ef024bcfad5ba84a359e868"
+  },
+  {
+   "source": "pipeline/causal_support.py",
+   "destination": "crypto424/disengagement/causal_support.py",
+   "original_sha256": "1d2a634bcf32e331ea3121b6e2bc2b266076791351e76b284f4014f04d90b028",
+   "integrated_sha256": "b9349a2799bb4f3e99364c698cf16c3508cff353fd8902a4c62ee06c5c5a376e"
+  },
+  {
+   "source": "pipeline/causal_traffic.py",
+   "destination": "crypto424/disengagement/causal_traffic.py",
+   "original_sha256": "273b4a37a6fae5bad5cdd2ba0bd957dbe735822c5628e3de7113b9beb61266c6",
+   "integrated_sha256": "56154b14b3726c4d821e2209d614e5713b50f3d73b082677bea348f237f0e610"
+  },
+  {
+   "source": "pipeline/cohort_pilot.py",
+   "destination": "crypto424/disengagement/cohort_pilot.py",
+   "original_sha256": "2d9c221f2e6ba347569533764dc73598c0abfe46cf6755e2c6ffb11bc82271c1",
+   "integrated_sha256": "2c1c83d4fdbaf629b7bded99703fdb4bc30cad114f8cf3355387fe59f0d125e0"
+  },
+  {
+   "source": "pipeline/cohort_planning.py",
+   "destination": "crypto424/disengagement/cohort_planning.py",
+   "original_sha256": "fe6d1ccb67e322e2e9bd472b66906cb12d70441b446c3ab4307335462caf86de",
+   "integrated_sha256": "fe6d1ccb67e322e2e9bd472b66906cb12d70441b446c3ab4307335462caf86de"
+  },
+  {
+   "source": "pipeline/community_causal.py",
+   "destination": "crypto424/disengagement/community_causal.py",
+   "original_sha256": "af9a1d3797406090dc48b308d91d9fbed91d17aae6289b24e30619b93e31036a",
+   "integrated_sha256": "3cb077818d97a463a44450f66c980a7f844c4444e345761683f1dbe324c9e804"
+  },
+  {
+   "source": "pipeline/community_judge_dataset.py",
+   "destination": "crypto424/disengagement/community_judge_dataset.py",
+   "original_sha256": "81bf1245807038ab8ea95ada8d2b3f499b8685cdcbfa615fc4b2e78a880002f3",
+   "integrated_sha256": "1453b87277939cb21ef83d27c5cf60be4e3ca2a581c73279ccac4a0381201474"
+  },
+  {
+   "source": "pipeline/community_results.py",
+   "destination": "crypto424/disengagement/community_results.py",
+   "original_sha256": "6609848c658819c196d484cfa9d31fd4cc5ccdf51e17f8d3684611425a6423c6",
+   "integrated_sha256": "09779077fe271cef82b837ebe70fa8781a92f50fecdc30e540283433a3f2d6ee"
+  },
+  {
+   "source": "pipeline/connection_measure.py",
+   "destination": "crypto424/disengagement/connection_measure.py",
+   "original_sha256": "52aed50a16baab530665217d1ef6533fa08a0a0db06d3a8ccbacf24018801238",
+   "integrated_sha256": "52aed50a16baab530665217d1ef6533fa08a0a0db06d3a8ccbacf24018801238"
+  },
+  {
+   "source": "pipeline/dag_hypotheses.py",
+   "destination": "crypto424/disengagement/dag_hypotheses.py",
+   "original_sha256": "1130776d5e1591a7c8e88110fa8d24fc92cab47b4e1a3deb165fc3e5d12476fd",
+   "integrated_sha256": "9b7360550b8cf36b4f9feac964a02f811af3b8f319b5294afe90b950e4d8fce5"
+  },
+  {
+   "source": "pipeline/departure.py",
+   "destination": "crypto424/disengagement/departure.py",
+   "original_sha256": "6104b99f020d336b0e9d21b994567614ce0a14d25549290b0b599e7640c2583d",
+   "integrated_sha256": "feafd1b0b14ca6340c2c630ff94478b977598476053a2031c459442448339760"
+  },
+  {
+   "source": "pipeline/evaluate_community_judge.py",
+   "destination": "crypto424/disengagement/evaluate_community_judge.py",
+   "original_sha256": "a6e19a4d083c7db4ad35f71435127c2e95559f7488887bf679e6869113fc3c86",
+   "integrated_sha256": "ec79ee75e97dbc8ca100311ab2bab762846cd8d2a6e364637e7628f59ac3c75d"
+  },
+  {
+   "source": "pipeline/evaluate_financial_judge.py",
+   "destination": "crypto424/disengagement/evaluate_financial_judge.py",
+   "original_sha256": "0650aa8fbc13cb128c515045c1e8dcd8bd271d598fc0a0477b25270aaf769a2d",
+   "integrated_sha256": "f99e6f7f32c1acf78c6732e1c9980c561f5e4eff9fa54fc5321c22705f5bcb78"
+  },
+  {
+   "source": "pipeline/expand_community_sample.py",
+   "destination": "crypto424/disengagement/expand_community_sample.py",
+   "original_sha256": "f97e5582f3899588ba33c35cf82c9e6604285280b3198a43acac70cb5c032f69",
+   "integrated_sha256": "b5fb93baf83020c56cb764661b2891f3352c0bdc6b6375c5e781296d8d419695"
+  },
+  {
+   "source": "pipeline/features.py",
+   "destination": "crypto424/disengagement/features.py",
+   "original_sha256": "454a6e21381d36bec6ceebf398a88b7d5e00b828b82a762ce9fa352af743bcfd",
+   "integrated_sha256": "a4692a84d5cbad83df4fa28f806e16e4672b8fb8122ea2296201e2b075018e63"
+  },
+  {
+   "source": "pipeline/final_analysis.py",
+   "destination": "crypto424/disengagement/final_analysis.py",
+   "original_sha256": "591a739d6a2cb6ec0ec54a7a5ee8e2f3a4f5568f265910613f6d07d1701af0c6",
+   "integrated_sha256": "1872f92b3c77b945c973b3c598ceedf8d24f4842b5e5bafaa9219fd7fca49401"
+  },
+  {
+   "source": "pipeline/financial_judge_dataset.py",
+   "destination": "crypto424/disengagement/financial_judge_dataset.py",
+   "original_sha256": "5a7a3104e5a8d912f2193993c144843f03d0ec3098935345fbe117eb3ca9be5e",
+   "integrated_sha256": "d094340a1357599cbb44d319419f420377c6c2df4a02f074b61efb6382310ca7"
+  },
+  {
+   "source": "pipeline/finish_causal_pilot.py",
+   "destination": "crypto424/disengagement/finish_causal_pilot.py",
+   "original_sha256": "92e34c0d994dbd00d27f3d81b2afcc89e719332dc6b39ca8ac25bec7f70a719b",
+   "integrated_sha256": "83451d8e73b37563dbad627a05154486c704722b6ef65489fe15d7a4ac74a042"
+  },
+  {
+   "source": "pipeline/finish_completed_cohorts.py",
+   "destination": "crypto424/disengagement/finish_completed_cohorts.py",
+   "original_sha256": "4220e50ecf03fd09ddd5668d35ac16cb6fba55869bdfe3c147b4579c16b7d841",
+   "integrated_sha256": "e215c61a48bd01c2ea35a7b235ca8968439f2347b80df32fa95cb0d1c666d884"
+  },
+  {
+   "source": "pipeline/finish_dag_analysis.py",
+   "destination": "crypto424/disengagement/finish_dag_analysis.py",
+   "original_sha256": "94fb00a5c61cb810539aed069d6305cc8467c77726a80e84cc5f2ceade04fcfd",
+   "integrated_sha256": "4a59b8b38b9ef67c3df1460c50a0c9f1b87693d5039038feddce9c1922807530"
+  },
+  {
+   "source": "pipeline/grok_community_judge.py",
+   "destination": "crypto424/disengagement/grok_community_judge.py",
+   "original_sha256": "c51fd8896674c14e357c748305941de8b2721c32b05bfbab6a1ba1b3e629a3e1",
+   "integrated_sha256": "8f1ec432903f269bd2d765b116c008a94b0db43e3ba1d09a052be5e0f1bd72ae"
+  },
+  {
+   "source": "pipeline/groq_community_judge.py",
+   "destination": "crypto424/disengagement/groq_community_judge.py",
+   "original_sha256": "384174d819b85143fb1d97fc92bf9506d4857440de7b02d9fb59729381ab8b11",
+   "integrated_sha256": "15c51764e8d9e14b77c2e7529e30be2076a40d99f7ecdc9ccb0d3294d3b75a63"
+  },
+  {
+   "source": "pipeline/import_calibration_review.py",
+   "destination": "crypto424/disengagement/import_calibration_review.py",
+   "original_sha256": "d6de1223a35cd5178f11ad528e6b3c537f5430b52f7407d4a9831d8f94018d29",
+   "integrated_sha256": "570f1e23012d609273fff59bbc38b95381d8d8c54170b49e639345a7b59170e4"
+  },
+  {
+   "source": "pipeline/legacy_helpers.py",
+   "destination": "crypto424/disengagement/legacy_helpers.py",
+   "original_sha256": "779e27457ea2202b8f4af30499b23d51f4ac9ae7b13a264a9bdff8f3e55f5328",
+   "integrated_sha256": "490633a64db0cea11f2c5bd5442bde47aa563170881130d9e01a61e6f4025bab"
+  },
+  {
+   "source": "pipeline/prepare_dag_analysis.py",
+   "destination": "crypto424/disengagement/prepare_dag_analysis.py",
+   "original_sha256": "3621c5a7b786a20eb874061f0c3db431a70f068ae64b11ef5e69cd61840dc18e",
+   "integrated_sha256": "3380f66336c4ea78c1820bcdd747d84d2ae3d43f368857fe62aa0e45af6a3065"
+  },
+  {
+   "source": "pipeline/price_feasibility.py",
+   "destination": "crypto424/disengagement/price_feasibility.py",
+   "original_sha256": "adf41f68cca8e7bb88a1d9417354e710e6c2b324bbcefbb5e157cf4f31115c07",
+   "integrated_sha256": "c28db47ef557fd376ea2f784898ab736bfbc4e98a84b54094f02e8dfbc5cd471"
+  },
+  {
+   "source": "pipeline/project_constants.py",
+   "destination": "crypto424/disengagement/project_constants.py",
+   "original_sha256": "b3be8282e65c1df8dc2e2b623e8625c0dded8ef8a47c231c0a55be8fbb31ccfb",
+   "integrated_sha256": "a7f8d24b9f959ca93d6e20a9106733fee4fc8adb018af9d1c871fe32cdc40890"
+  },
+  {
+   "source": "pipeline/project_paths.py",
+   "destination": "crypto424/disengagement/project_paths.py",
+   "original_sha256": "37adc5ce69f031d9226b5db01627ccf76ae827df1c94931b464ff4961617a2f5",
+   "integrated_sha256": "da6e2cc79e1287fbb08007c0cd41ea5d86ceecc5fd89b6eb5c54c3e02f5cd868"
+  },
+  {
+   "source": "pipeline/rank_historical_subreddits.py",
+   "destination": "crypto424/disengagement/rank_historical_subreddits.py",
+   "original_sha256": "170ad52e85ce4526f650979bd1af8c6e477a18723e595b2cc448f47ce91146fb",
+   "integrated_sha256": "4ae91f8f24e85426ce0444c760a647b789d8b9122681e3bcb3fd469cc0d9cab0"
+  },
+  {
+   "source": "pipeline/rolling_disengagement.py",
+   "destination": "crypto424/disengagement/rolling_disengagement.py",
+   "original_sha256": "f6d6c8cf85de511506e5ed87e3abed7518af7b078ebec488ec8452d458c1fbd4",
+   "integrated_sha256": "82a7ffdf15a0176a882a4b9cd8da03b52d1efc18c2df5490813e7ad7396cfd6a"
+  },
+  {
+   "source": "pipeline/study_windows.py",
+   "destination": "crypto424/disengagement/study_windows.py",
+   "original_sha256": "959422fdeee85d1d2d6096e7a8eccdd36c611a76fb86a4c8ae7f548c10735b70",
+   "integrated_sha256": "7ba2ebde79c138ff0d3ce30a966b3e562fd8394afafa478ec73517eb2f546ee6"
+  },
+  {
+   "source": "pipeline/subreddit_selection.py",
+   "destination": "crypto424/disengagement/subreddit_selection.py",
+   "original_sha256": "5ad33d118eac9ddb8d9354738ab01e165611615b36d037bdce481fdba16524bc",
+   "integrated_sha256": "61bf40c86392819e2ae9e6f48d3edd45bc6d772a69e5babe62fa022e752c9f52"
+  }
+ ],
+ "integrated_main_sha256": "db828e09fc84dd8e4e2361673e6480e8dcb30d97e2c5ba635ef1edaade6741da",
+ "additional_helpers": {
+  "crypto424/disengagement/group_definitions.py": "95b751cd7e4e2767b1c2c6eadaba43607edcc0052aad524f33e3ed75b2658853"
+ },
+ "definition_alignment": "crypto424/DEFINITION_ALIGNMENT.md",
+ "part3_interests": {
+  "files_sha256": {
+   "crypto424/interests/README.md": "4ad531f1a76312b302f8932d9b2c1d4e020104b46b3e77bfc43639b225a1498e",
+   "crypto424/interests/__init__.py": "b92141da53a4395f4e9a4fd00057a0354ec3bb3b3eb8147865ba66540d52e3fd",
+   "crypto424/interests/figures.py": "79d209f72e541e1080db965771f12deb57959d7ee55e67806a4068eb37444a9f",
+   "crypto424/interests/joining.py": "d8cb09d9d1fbd5b721e4781700acc6fdb93a9c88a88efe756724f505eb2d7789",
+   "crypto424/interests/panel.py": "1647814a0a75ee5103f08702163af4bfe3e5bf3c09d4a54f871c97e584e5b925",
+   "crypto424/interests/resources/saved/auc_gains_cv.csv": "3e5ab39593f002d51daf534afc0a8ef9c10cd04438d27ce79c682d51245bb3ad",
+   "crypto424/interests/resources/saved/decomposition.csv": "1d85e3efdd02f844ba64f0287aafcf1505ecf43f3315a3ca609d9e518728e29b",
+   "crypto424/interests/resources/saved/history_by_role.csv": "5773813d0dab48206aaa8070fefeeb7453377c31570e3b270105dfbdf356737b",
+   "crypto424/interests/resources/saved/k_selection.csv": "763c338229146e0b28791577ad675dd1b7f3aee9d44edd974c30e43d33b35c52",
+   "crypto424/interests/resources/saved/manifest.json": "cb66843e766b4f0230a999f253e13e10054403c19014e2e05e8d67c9d31df9c8",
+   "crypto424/interests/resources/saved/panel200_monthly_hazard.csv": "552db645ac8c21ceaecf2ca672348b55a4522b73fcb281a2a6ca0956df4c928a",
+   "crypto424/interests/resources/saved/panel200_peak_share_by_segment.csv": "8ccd65ff2c4945bf64765d2ee4412c49b904b0d05d56063fcde585a5f5afb486",
+   "crypto424/interests/resources/saved/panel50_peak_share.csv": "0b507326c2d759389839b7b5b5e710dba55f9f7521821ae0755ee96ffe1cc7fb",
+   "crypto424/interests/resources/saved/panel50_periods.csv": "26acefdd4f3ca894f9b92dbed95783ef358aeda673695e0a92817877f21e5ede",
+   "crypto424/interests/resources/saved/panel50_relative_rates.csv": "ea8d7161c929199d2e523c13364eb631814242286a27fd711933cf27a9fd4492",
+   "crypto424/interests/resources/saved/panel50_top_predictors.csv": "08168e36c4c961f1af9e7758360d2766345cac26fc8a914773aae0a7ed58b8a2",
+   "crypto424/interests/resources/saved/prediction_gains.csv": "704054b677afbc4d4e815673f109141a7ed84d95bec1e1f3fc38ca9a7c1bebe7",
+   "crypto424/interests/resources/saved/prediction_performance.csv": "60579efa2ef7a3fe44af75e96e7e928520c031a2106f8cf52ad1d54a016f4c8a",
+   "crypto424/interests/resources/saved/prediction_performance_join.csv": "502d957704ac4e0a5be0d4ea5cc37c1f08a69c3dc589af618cea2c4b060e0394",
+   "crypto424/interests/resources/saved/retention_by_segment.csv": "49a1f7265e56931bd4c14eb9b38c960e41506160cc38ef4b0d3e1d7626ea7834",
+   "crypto424/interests/resources/saved/retention_overall.csv": "705dc7d594c0af4c970680a73e6484d914385eb6ef84c5e6e5b2a1c87a0ee192",
+   "crypto424/interests/resources/saved/robustness_k.csv": "8b85b4302e4527f9b3d077145face55343037d7cbfbff21c6d5a344dd3857ef3",
+   "crypto424/interests/resources/saved/runup_vs_calm.csv": "108d549e0848add554e110dee8de9b0b654a6d49e3bdf5cbf29607e191e39dce",
+   "crypto424/interests/resources/saved/segment_centroids.csv": "00424e3338cb669dc20989c1e9ad7d811e31d5f0dd2a8545a9bcb686a36a2c22",
+   "crypto424/interests/resources/saved/segment_descriptions.csv": "1cddde28e682b66017808316dd7d361c22f2e907e8b256f1096cdf8a4e11745a",
+   "crypto424/interests/resources/saved/segment_mix.csv": "88606e758005ef74be791082470d298676ffdfe91570ab19b78ee16c83c86371",
+   "crypto424/interests/resources/saved/segment_profiles.csv": "4832869df1545d78194de3f904773232255f049d82c5a0f3294d9cadb05b18b9",
+   "crypto424/interests/saved.py": "d63992cd05a2136b2b2943fcbf444dc5cc5443d28e0c6ff56977d04aebc74ee4",
+   "crypto424/interests/segments.py": "ba8a44c65b958796888376bcccd116f5674c1bca511fafd57f14000345d524d5",
+   "crypto424/interests/settings.py": "00490e1531911eb8a6a29bd1d27ab18b72e57f508f532236ffcfcc9f404f080d"
+  },
+  "group_modules_unchanged": true
+ },
+ "part4_bubbles": {
+  "files_sha256": {
+   "crypto424/bubbles/README.md": "644cdefe2a2f677701521a90fb9838fd627aa52c944d2def4fc26ac4b6089dc2",
+   "crypto424/bubbles/__init__.py": "fea9c9752669bcb00d4ac1349dfe9385539fcc7360348003c4c7768ccc14cc0f",
+   "crypto424/bubbles/analysis.py": "c6209c8921683e1dbbb60d7b91ce3711cef6ee0a80eff31de46884c95903289e",
+   "crypto424/bubbles/decompose.py": "5fe89833426f79f94cb2dc796f5053a464b498c6c71736d412817c8e93725644",
+   "crypto424/bubbles/entry.py": "b149f586a8d9576cb725335ccdb5aeac097081cbc6862db3de33c9191e668a72",
+   "crypto424/bubbles/figures.py": "3b3114334824f6a04391a93b54c60aaad74f015242742e01be7ccaf897d23fc1",
+   "crypto424/bubbles/labels.py": "d4921eef723d4682c9728c1670fd289af8184217d136485521abfa78c580d7f2",
+   "crypto424/bubbles/origins.py": "942d10f3522e1c041e8a937cdfa7eda79b075546dd3acbdb5aed7604d5ef28d7",
+   "crypto424/bubbles/profiles.py": "eb67c135c3ceff8da38684452f103634222a131f08163599ec60d86e83116280",
+   "crypto424/bubbles/saved.py": "5ebdcedfd1072e55fa9234a549086085cb5ef3698b59ce2d21f1e4db68ce7be8",
+   "crypto424/bubbles/scan.py": "11608b235d5e02df77964701e8045bc95759071399ec516c962264a4592c9cb8",
+   "crypto424/bubbles/settings.py": "d96026c6a49a18ef2ddd9b796b20fcf3db1faf3ef11a26f1d98af815616f4ba5",
+   "crypto424/bubbles/tests/test_bubbles.py": "e28bcdaf951cc6c06fcd312ded2427086a1f50552e49c736c471a27d16b23515",
+   "crypto424/bubbles/resources/saved/composition.csv": "90ed72a7454afdd62686caecbb3b6242a44dcbbdc4768a7a92c48200d263b65a",
+   "crypto424/bubbles/resources/saved/decomposition_monthly.csv": "6c43440b544ca47f301c1304fe112c961e75957e753fe863e22065a25cd7a125",
+   "crypto424/bubbles/resources/saved/decomposition_periods.csv": "fb1896836f034034e4aadde56cf74b8d2a32a5cdb0b2ebb4dc789e8afe299d82",
+   "crypto424/bubbles/resources/saved/destinations.csv": "e137cb7e80e3a2d09b8adcbc22c55038df4fde6b7ea127e9e48acc47494c00d5",
+   "crypto424/bubbles/resources/saved/destinations_summary.csv": "89493914035e082c8d7eb1db95fbbaf915dd129857a127f6dd9393da9925afc0",
+   "crypto424/bubbles/resources/saved/entry_counts.csv": "af7b9ff71b3bb446bf39c2ce6b4804eb121f90b7b9f8a751ae92de9a9bcc5704",
+   "crypto424/bubbles/resources/saved/entry_gaps.csv": "1514fc2b024be78da49f9e9de561f4e1674726b49fa670daaa22f13c140593cc",
+   "crypto424/bubbles/resources/saved/entry_profile_gap.csv": "72f07ab7b9773adc7797a9ca79124db42944662725a30490e4436fe2bbbaa5f6",
+   "crypto424/bubbles/resources/saved/entry_profile_means.csv": "ef718aeca1dd61d0edaefb5d44922007a9e91ac56aee5664e3a29fa0525d2050",
+   "crypto424/bubbles/resources/saved/entry_retention_raw.csv": "4c02f4a4d796de0fd224ab8221c1b4fc45ac9849b8d01755f3acfbb85939015f",
+   "crypto424/bubbles/resources/saved/group_check.csv": "9cbf52512ab58e265024ec3a4cc31bf5444fd7fe0f98b810ad17be2d2dedd474",
+   "crypto424/bubbles/resources/saved/lapse_sensitivity.csv": "a9c9c388f8c20dc4170764b30bce120aaf2398f6ded3f3f48fd23f2c2ce5f986",
+   "crypto424/bubbles/resources/saved/manifest.json": "a28a4d67a91781c2362423f86d20a9ffc40d5c388abee484a2e11cca2cf5f55d",
+   "crypto424/bubbles/resources/saved/origins_clusters.csv": "ae08c2e1d882841e1430c5838b4a1710c57eedaea69a7e71bc99ed9a4e7a2a61",
+   "crypto424/bubbles/resources/saved/origins_n.csv": "a00e898c1677ba718c92c15a87829e7d56fd96a9825329f1e5e59b55815f4a87",
+   "crypto424/bubbles/resources/saved/origins_subs.csv": "5b93744ee2a682dd0a800534e10c85e6ef22077bd0198d608149c279b23fc3c2",
+   "crypto424/bubbles/resources/saved/prior_other_crypto.csv": "cf5fa5aadc43b4ee450b8ec13046df71485a54339d3a6860527a6f86ba6268cb",
+   "crypto424/bubbles/resources/saved/role_profiles.csv": "70e81a168ad8d8933228f35e0019f4407a16d3ce2f67729c5b465299de875520",
+   "crypto424/bubbles/resources/saved/role_tests.csv": "6456abbc95aeaa35c0a1a5efada8ab97dffbfb41f4d005a6fb8d14456be78e9f",
+   "crypto424/bubbles/resources/saved/run_info.csv": "0227e87676312ed5bf39474b16d121de8dbf00ce6cbb4f85848ae2a02cc201d8",
+   "crypto424/bubbles/resources/saved/step5_roles.csv": "b2cc1c09893609ea10f5e4ee98db258813115188216aac9283ab54ecdc6e804e",
+   "crypto424/bubbles/resources/saved/window_counts.csv": "3c247a6ebe522e47555b8d20d65d8f99cd5a57c450f1d3b7aaf6ed979253821b",
+   "crypto424/bubbles/resources/saved/window_followup.csv": "71903561685b2b31c0e2ca37f6d40b83f9d335f557ab8cb78d7ce6d897cff552",
+   "crypto424/bubbles/resources/saved/window_ratios.csv": "2d52d8a79b2d5fea574e43a1a528d87d0fe2669a596d9751c75261c37f60fee1"
+  },
+  "group_modules_unchanged": true,
+  "part3_interests_unchanged": true
+ }
+}

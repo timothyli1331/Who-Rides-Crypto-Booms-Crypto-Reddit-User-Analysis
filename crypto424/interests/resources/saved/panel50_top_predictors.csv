@@ -1,0 +1,11 @@
+feature,odds_ratio_per_sd,coef_per_sd
+Subreddits (log),1.46,0.37843643572024505
+Personal finance & investing,1.23,0.20701416938432612
+PC building & VR,1.17,0.1570037488096647
+Programming,1.16,0.14842000511827322
+"Fitness, MMA & Joe Rogan",1.13,0.12221763272424911
+Competitive shooters & streaming,1.12,0.11332868530700327
+Women's communities,0.77,-0.2613647641344075
+Rule 34 & furry,0.82,-0.19845093872383832
+Sex & dating,0.91,-0.09431067947124129
+Single-player RPGs,0.92,-0.08338160893905101

@@ -1,0 +1,130 @@
+{
+  "method": "Cross-fitted augmented inverse probability weighting (AIPW)",
+  "interpretation": "Adjusted average risk difference; ATE only under consistency, conditional exchangeability and positivity. Identification not approved.",
+  "estimand": "E[Y(1)-Y(0)] in the retained complete-case population under identification assumptions",
+  "cate_estimated": true,
+  "outcome": "disengaged90_by_horizon",
+  "controls": [
+    "prior_reddit_comments",
+    "prior_reddit_posts",
+    "prior_active_days",
+    "prior_subreddits",
+    "prior_other_crypto_events",
+    "initial_sentiment",
+    "entry_hour_sin",
+    "entry_hour_cos",
+    "entry_weekday_sin",
+    "entry_weekday_cos",
+    "entry_day_index",
+    "initial_is_submission",
+    "prior30d_return"
+  ],
+  "omitted_baseline_controls": [
+    "prior_hour_distinct_authors"
+  ],
+  "n": 5952,
+  "input_users": 5952,
+  "excluded_incomplete": 0,
+  "treated_users": 2935,
+  "comparison_users": 3017,
+  "unadjusted_risk_treated": 0.8405451448040886,
+  "unadjusted_risk_comparison": 0.7915147497514087,
+  "adjusted_risk_difference": 0.048645173002521226,
+  "adjusted_risk_difference_percentage_points": 4.864517300252123,
+  "iid_se_diagnostic_only": 0.010755754257609723,
+  "calendar_week_clusters": 27,
+  "calendar_cluster_se_diagnostic_only": 0.008511734182767492,
+  "cluster_ci95": [
+    0.03196217400429694,
+    0.0653281720007455
+  ],
+  "parameters": {
+    "folds": 5,
+    "seed": 424,
+    "propensity": "RandomForestClassifier",
+    "outcome_models": "Separate RandomForestRegressor per treatment arm",
+    "n_estimators": 200,
+    "min_samples_leaf": 10,
+    "max_features": 0.8,
+    "n_jobs": 1,
+    "propensity_clip": 0.025,
+    "automatic_trimming": false,
+    "sample_weighting": false
+  },
+  "overlap": {
+    "raw_propensity_quantiles": {
+      "0": 0.010188878791605436,
+      "0.01": 0.0639419590065803,
+      "0.1": 0.30122492110863514,
+      "0.5": 0.517594588829655,
+      "0.9": 0.6469817262702361,
+      "0.99": 0.7409516748351268,
+      "1": 0.8509981873428275
+    },
+    "clipped_users": 14,
+    "raw_propensity_outside_0p1_0p9": 98
+  },
+  "limitations": [
+    "Unobserved motivation, topic, contribution quality and holdings can confound treatment and inactivity.",
+    "Baseline controls precede exposure; participation and reactions within 72 hours can feed back.",
+    "No reply has multiple causes and reply versions; consistency of a reply intervention is not established.",
+    "Conditioning on receiving a reply changes the population and may induce selection bias.",
+    "First 90-day gap confirmed by day 120 differs from permanent departure; silence may start during exposure measurement.",
+    "Few entry-week clusters do not support reliable clustered intervals.",
+    "Propensity clipping stabilizes weights but can introduce bias; inspect overlap before interpreting estimates.",
+    "AIPW estimates can lie outside [-1,1] in finite samples; results are not clipped to look plausible.",
+    "Human/LLM measurement error and complete-case exclusions can bias the negative-treatment comparison.",
+    "Prior-hour traffic is explicitly omitted; residual posting-context confounding may remain."
+  ],
+  "exposure_definition": {
+    "contrast": "T=1 no replies; T=0 at least one direct reply in first72h",
+    "source": "[local path omitted]",
+    "completion_status": {
+      "status": "complete",
+      "scope": "Only fully observed cohorts at snapshot time; not the entire12000-user plan",
+      "created_utc": "2026-12-02T21:39:23.172287+00:00",
+      "unique_users": 5952,
+      "sampled_rows_before_deduplication": 6000,
+      "repeat_authors_excluded": 48,
+      "included_months": [
+        "2017-11",
+        "2017-12",
+        "2018-01",
+        "2018-02",
+        "2018-03",
+        "2018-04"
+      ],
+      "excluded_incomplete_months": [
+        "2018-05",
+        "2018-06",
+        "2018-07",
+        "2018-08",
+        "2018-09",
+        "2018-10"
+      ],
+      "by_month": {
+        "2017-11": 1000,
+        "2017-12": 1000,
+        "2018-01": 1000,
+        "2018-02": 999,
+        "2018-03": 987,
+        "2018-04": 966
+      },
+      "table_sha256": "d0ecfd94b8414a84c4631ccbd9aff4bef7f312c26da2affefc7442fabd644bc8",
+      "omitted_baseline_controls": [
+        "prior_hour_distinct_authors"
+      ],
+      "new_remote_scans": 0,
+      "new_llm_calls": 0,
+      "negative_treatment_available": false,
+      "limitation": "Completed early months alone do not establish a rally-versus-calm comparison. Omitted traffic may confound replies and inactivity."
+    },
+    "new_llm_calls": 0,
+    "new_archive_scans": 0
+  },
+  "classification_counts": {
+    "classified": 5952
+  },
+  "grouped_cate_estimated": true,
+  "individual_cate_estimated": false
+}

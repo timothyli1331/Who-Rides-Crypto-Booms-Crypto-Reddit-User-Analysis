@@ -1,0 +1,121 @@
+{
+  "method": "Cross-fitted augmented inverse probability weighting (AIPW)",
+  "interpretation": "Adjusted average risk difference; ATE only under consistency, conditional exchangeability and positivity. Identification not approved.",
+  "estimand": "E[Y(1)-Y(0)] in the retained complete-case population under identification assumptions",
+  "cate_estimated": true,
+  "outcome": "disengaged90_by_horizon",
+  "controls": [
+    "prior_reddit_comments",
+    "prior_reddit_posts",
+    "prior_active_days",
+    "prior_subreddits",
+    "prior_other_crypto_events",
+    "initial_sentiment",
+    "entry_hour_sin",
+    "entry_hour_cos",
+    "entry_weekday_sin",
+    "entry_weekday_cos",
+    "entry_day_index",
+    "initial_is_submission",
+    "prior30d_return"
+  ],
+  "omitted_baseline_controls": [
+    "prior_hour_distinct_authors"
+  ],
+  "n": 2781,
+  "input_users": 5952,
+  "excluded_incomplete": 3171,
+  "treated_users": 1337,
+  "comparison_users": 1444,
+  "unadjusted_risk_treated": 0.7845923709798055,
+  "unadjusted_risk_comparison": 0.7943213296398892,
+  "adjusted_risk_difference": -0.005521605975975341,
+  "adjusted_risk_difference_percentage_points": -0.5521605975975341,
+  "iid_se_diagnostic_only": 0.016675012687622778,
+  "calendar_week_clusters": 27,
+  "calendar_cluster_se_diagnostic_only": 0.018869712912313943,
+  "cluster_ci95": [
+    -0.04250624328411067,
+    0.03146303133215999
+  ],
+  "parameters": {
+    "folds": 5,
+    "seed": 424,
+    "crossfit_split": "entry-week grouped",
+    "propensity": "RandomForestClassifier",
+    "outcome_models": "Separate RandomForestRegressor per treatment arm",
+    "n_estimators": 200,
+    "min_samples_leaf": 10,
+    "max_features": 0.8,
+    "n_jobs": 1,
+    "propensity_clip": 0.025,
+    "automatic_trimming": false,
+    "sample_weighting": false
+  },
+  "overlap": {
+    "raw_propensity_quantiles": {
+      "0": 0.1654592272240702,
+      "0.01": 0.2308780804592185,
+      "0.1": 0.3163846555404073,
+      "0.5": 0.4737897599655354,
+      "0.9": 0.6595990260847685,
+      "0.99": 0.7825841568234997,
+      "1": 0.8820277032376184
+    },
+    "clipped_users": 0,
+    "raw_propensity_outside_0p1_0p9": 0
+  },
+  "limitations": [
+    "Unobserved motivation, topic, contribution quality and holdings can confound treatment and inactivity.",
+    "Baseline controls precede exposure; participation and reactions within 72 hours can feed back.",
+    "No reply has multiple causes and reply versions; consistency of a reply intervention is not established.",
+    "Conditioning on receiving a reply changes the population and may induce selection bias.",
+    "First 90-day gap confirmed by day 120 differs from permanent departure; silence may start during exposure measurement.",
+    "Few entry-week clusters do not support reliable clustered intervals.",
+    "Propensity clipping stabilizes weights but can introduce bias; inspect overlap before interpreting estimates.",
+    "AIPW estimates can lie outside [-1,1] in finite samples; results are not clipped to look plausible.",
+    "Human/LLM measurement error and complete-case exclusions can bias the negative-treatment comparison.",
+    "General reply tone, NOT validated hostility, dismissal or treatment toward the newcomer. Restricting to recipients can induce selection bias.",
+    "Preceding-hour traffic omitted; cross-fitting holds entry weeks together but does not remove hidden calendar confounding."
+  ],
+  "exposure_definition": {
+    "hypothesis": "vader-negative",
+    "contrast": "Among reply recipients: any reply with VADER compound <= -0.05 versus all observed replies > -0.05. Unknown text excluded unless another reply establishes negative tone.",
+    "outcome_definition": "First qualifying rolling 90-day gap confirmed by entry+120d (original outcome)",
+    "controls": [
+      "prior_reddit_comments",
+      "prior_reddit_posts",
+      "prior_active_days",
+      "prior_subreddits",
+      "prior_other_crypto_events",
+      "initial_sentiment",
+      "entry_hour_sin",
+      "entry_hour_cos",
+      "entry_weekday_sin",
+      "entry_weekday_cos",
+      "entry_day_index",
+      "initial_is_submission",
+      "prior30d_return"
+    ],
+    "omitted_traffic": true,
+    "caution": "General reply tone, NOT validated hostility, dismissal or treatment toward the newcomer. Restricting to recipients can induce selection bias.",
+    "new_reddit_scans": 0,
+    "llm_calls": 0,
+    "effect_direction": "Positive = higher subsequent inactivity for T=1",
+    "market_interpretation": null
+  },
+  "input_provenance": {
+    "snapshot": "[local path omitted] 424 Final Project/data/causal/expansion_12000_v1/completed_snapshot/combined_analysis_table.parquet",
+    "snapshot_sha256": "d0ecfd94b8414a84c4631ccbd9aff4bef7f312c26da2affefc7442fabd644bc8",
+    "analysis_inputs_sha256": "e1f26f2fa38e9193e5924b57b5d8e8b7db9be8a1218059a9369df35c0fd48415",
+    "implementation_sha256": "1130776d5e1591a7c8e88110fa8d24fc92cab47b4e1a3deb165fc3e5d12476fd",
+    "estimator_sha256": "4aebb52b069c7322102d798ca16841e42ed0bde8bcbea2546234a8c9990f35ef"
+  },
+  "classification_counts": {
+    "excluded_no_replies": 2935,
+    "classified": 2781,
+    "unknown_reply_treatment": 236
+  },
+  "grouped_cate_estimated": true,
+  "individual_cate_estimated": false
+}

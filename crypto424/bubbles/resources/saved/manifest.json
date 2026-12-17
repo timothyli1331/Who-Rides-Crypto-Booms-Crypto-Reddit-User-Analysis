@@ -1,0 +1,28 @@
+{
+ "note": "analysis.run() on the group's crypto_feas inputs with the original (28 Nov) Step 5 files; Dec 2026",
+ "files_sha256": {
+  "run_info.csv": "0227e87676312ed5bf39474b16d121de8dbf00ce6cbb4f85848ae2a02cc201d8",
+  "composition.csv": "90ed72a7454afdd62686caecbb3b6242a44dcbbdc4768a7a92c48200d263b65a",
+  "lapse_sensitivity.csv": "a9c9c388f8c20dc4170764b30bce120aaf2398f6ded3f3f48fd23f2c2ce5f986",
+  "window_counts.csv": "3c247a6ebe522e47555b8d20d65d8f99cd5a57c450f1d3b7aaf6ed979253821b",
+  "window_followup.csv": "71903561685b2b31c0e2ca37f6d40b83f9d335f557ab8cb78d7ce6d897cff552",
+  "window_ratios.csv": "2d52d8a79b2d5fea574e43a1a528d87d0fe2669a596d9751c75261c37f60fee1",
+  "group_check.csv": "9cbf52512ab58e265024ec3a4cc31bf5444fd7fe0f98b810ad17be2d2dedd474",
+  "step5_roles.csv": "b2cc1c09893609ea10f5e4ee98db258813115188216aac9283ab54ecdc6e804e",
+  "role_profiles.csv": "70e81a168ad8d8933228f35e0019f4407a16d3ce2f67729c5b465299de875520",
+  "role_tests.csv": "6456abbc95aeaa35c0a1a5efada8ab97dffbfb41f4d005a6fb8d14456be78e9f",
+  "entry_counts.csv": "af7b9ff71b3bb446bf39c2ce6b4804eb121f90b7b9f8a751ae92de9a9bcc5704",
+  "entry_retention_raw.csv": "4c02f4a4d796de0fd224ab8221c1b4fc45ac9849b8d01755f3acfbb85939015f",
+  "entry_gaps.csv": "1514fc2b024be78da49f9e9de561f4e1674726b49fa670daaa22f13c140593cc",
+  "entry_profile_gap.csv": "72f07ab7b9773adc7797a9ca79124db42944662725a30490e4436fe2bbbaa5f6",
+  "entry_profile_means.csv": "ef718aeca1dd61d0edaefb5d44922007a9e91ac56aee5664e3a29fa0525d2050",
+  "origins_clusters.csv": "ae08c2e1d882841e1430c5838b4a1710c57eedaea69a7e71bc99ed9a4e7a2a61",
+  "origins_subs.csv": "5b93744ee2a682dd0a800534e10c85e6ef22077bd0198d608149c279b23fc3c2",
+  "origins_n.csv": "a00e898c1677ba718c92c15a87829e7d56fd96a9825329f1e5e59b55815f4a87",
+  "prior_other_crypto.csv": "cf5fa5aadc43b4ee450b8ec13046df71485a54339d3a6860527a6f86ba6268cb",
+  "destinations.csv": "e137cb7e80e3a2d09b8adcbc22c55038df4fde6b7ea127e9e48acc47494c00d5",
+  "destinations_summary.csv": "89493914035e082c8d7eb1db95fbbaf915dd129857a127f6dd9393da9925afc0",
+  "decomposition_monthly.csv": "6c43440b544ca47f301c1304fe112c961e75957e753fe863e22065a25cd7a125",
+  "decomposition_periods.csv": "fb1896836f034034e4aadde56cf74b8d2a32a5cdb0b2ebb4dc789e8afe299d82"
+ }
+}

@@ -1,0 +1,17 @@
+test,model,auc,auc_ci_low,auc_ci_high,top10_lift
+"2017 run-up, 5-fold CV",Activity only,0.718,0.707,0.728,3.3
+"2017 run-up, 5-fold CV",Segment + activity,0.723,0.712,0.733,3.4
+"2017 run-up, 5-fold CV",Interest profile (L1 logistic),0.752,0.742,0.762,4.0
+"2017 run-up, 5-fold CV",Interest profile (boosted trees),0.748,0.738,0.757,3.9
+"train 2017 run-up, test 2016 calm",Activity only,0.73,0.693,0.763,3.5
+"train 2017 run-up, test 2016 calm",Segment + activity,0.735,0.701,0.769,3.8
+"train 2017 run-up, test 2016 calm",Interest profile (L1 logistic),0.781,0.749,0.813,4.5
+"train 2017 run-up, test 2016 calm",Interest profile (boosted trees),0.777,0.744,0.809,4.3
+"train 2017 run-up, test 2019 calm",Activity only,0.708,0.677,0.734,3.2
+"train 2017 run-up, test 2019 calm",Segment + activity,0.714,0.682,0.74,3.4
+"train 2017 run-up, test 2019 calm",Interest profile (L1 logistic),0.765,0.741,0.788,4.0
+"train 2017 run-up, test 2019 calm",Interest profile (boosted trees),0.755,0.725,0.776,4.2
+"train 2017 run-up, test 2021 run-up",Activity only,0.71,0.702,0.716,3.2
+"train 2017 run-up, test 2021 run-up",Segment + activity,0.713,0.705,0.72,3.3
+"train 2017 run-up, test 2021 run-up",Interest profile (L1 logistic),0.732,0.725,0.738,3.7
+"train 2017 run-up, test 2021 run-up",Interest profile (boosted trees),0.73,0.723,0.737,3.6

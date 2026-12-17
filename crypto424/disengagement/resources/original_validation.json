@@ -1,0 +1,26 @@
+{
+  "validated_utc": "2026-12-10T17:52:39.275083+00:00",
+  "notebook": "Final_Analysis.ipynb",
+  "notebook_cells": 36,
+  "executed_code_cells": 15,
+  "embedded_figures": 7,
+  "fresh_kernel_run_all": "passed",
+  "minimal_portable_copy_run_all": "passed",
+  "full_real_data_model_refits": false,
+  "new_archive_scans": 0,
+  "llm_calls": 0,
+  "test_suites": {
+    "test_final_analysis.py": 5,
+    "test_study_windows.py": 6,
+    "test_binary_community_analysis.py": 6,
+    "test_dag_hypotheses.py": 5,
+    "test_community_judge.py": 4
+  },
+  "environment_note": "Existing Mac Conda readline extension segfaults on ordinary kernel startup. Fresh-kernel validation disabled optional terminal readline; scripts/register_final_kernel.py provides the same optional launcher. No third-party environment was modified.",
+  "unexecuted_optional_paths": [
+    "full real-data model refits",
+    "real-data window-variant remeasurement/refits",
+    "new source extraction",
+    "market-window feature rebuilding"
+  ]
+}

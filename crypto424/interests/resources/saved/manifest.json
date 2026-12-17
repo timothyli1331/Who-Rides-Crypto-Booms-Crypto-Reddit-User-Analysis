@@ -1,0 +1,32 @@
+{
+  "files_sha256": {
+    "auc_gains_cv.csv": "3e5ab39593f002d51daf534afc0a8ef9c10cd04438d27ce79c682d51245bb3ad",
+    "decomposition.csv": "1d85e3efdd02f844ba64f0287aafcf1505ecf43f3315a3ca609d9e518728e29b",
+    "history_by_role.csv": "5773813d0dab48206aaa8070fefeeb7453377c31570e3b270105dfbdf356737b",
+    "k_selection.csv": "763c338229146e0b28791577ad675dd1b7f3aee9d44edd974c30e43d33b35c52",
+    "panel200_monthly_hazard.csv": "552db645ac8c21ceaecf2ca672348b55a4522b73fcb281a2a6ca0956df4c928a",
+    "panel200_peak_share_by_segment.csv": "8ccd65ff2c4945bf64765d2ee4412c49b904b0d05d56063fcde585a5f5afb486",
+    "panel50_peak_share.csv": "0b507326c2d759389839b7b5b5e710dba55f9f7521821ae0755ee96ffe1cc7fb",
+    "panel50_periods.csv": "26acefdd4f3ca894f9b92dbed95783ef358aeda673695e0a92817877f21e5ede",
+    "panel50_relative_rates.csv": "ea8d7161c929199d2e523c13364eb631814242286a27fd711933cf27a9fd4492",
+    "panel50_top_predictors.csv": "08168e36c4c961f1af9e7758360d2766345cac26fc8a914773aae0a7ed58b8a2",
+    "prediction_gains.csv": "704054b677afbc4d4e815673f109141a7ed84d95bec1e1f3fc38ca9a7c1bebe7",
+    "prediction_performance.csv": "60579efa2ef7a3fe44af75e96e7e928520c031a2106f8cf52ad1d54a016f4c8a",
+    "prediction_performance_join.csv": "502d957704ac4e0a5be0d4ea5cc37c1f08a69c3dc589af618cea2c4b060e0394",
+    "retention_by_segment.csv": "49a1f7265e56931bd4c14eb9b38c960e41506160cc38ef4b0d3e1d7626ea7834",
+    "retention_overall.csv": "705dc7d594c0af4c970680a73e6484d914385eb6ef84c5e6e5b2a1c87a0ee192",
+    "robustness_k.csv": "8b85b4302e4527f9b3d077145face55343037d7cbfbff21c6d5a344dd3857ef3",
+    "runup_vs_calm.csv": "108d549e0848add554e110dee8de9b0b654a6d49e3bdf5cbf29607e191e39dce",
+    "segment_centroids.csv": "00424e3338cb669dc20989c1e9ad7d811e31d5f0dd2a8545a9bcb686a36a2c22",
+    "segment_descriptions.csv": "1cddde28e682b66017808316dd7d361c22f2e907e8b256f1096cdf8a4e11745a",
+    "segment_mix.csv": "88606e758005ef74be791082470d298676ffdfe91570ab19b78ee16c83c86371",
+    "segment_profiles.csv": "4832869df1545d78194de3f904773232255f049d82c5a0f3294d9cadb05b18b9"
+  },
+  "provenance": {
+    "who_stays": "segments.run() on the group's Drive inputs (step5_groups, step5_hist, community_clusters, authors/); identical to the Dec 2 run (Heidi_WhoStays.ipynb), seed 0.",
+    "segment_centroids.csv": "centroids used for every who-joins run (weighted mean Hellinger profile per segment).",
+    "panel50_*, runup_vs_calm, prediction_performance_join, auc_gains_cv": "1-in-50 panel run on Adroit, Dec 2 2026 (join_model.py --panel 50, same code as joining.run). Transcribed from that run's summary.txt (sha256 76d13dbd0cde4f6152ac6f615dbc5f048b065518c71d80ab8688f182d4514307); values are rounded as printed there.",
+    "panel200_*": "1-in-200 panel run on Adroit, Dec 2 2026 (three periods; no 2019 calm). Used for monthly timing, which the 1-in-50 summary does not list.",
+    "not_included": "Full 1-in-50 tables (per-segment join-rate intervals, monthly timing, all coefficients) and the run-up vs calm gain test stay on Adroit; joining.run() recomputes them."
+  }
+}

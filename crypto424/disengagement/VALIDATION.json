@@ -1,0 +1,53 @@
+{
+  "default_notebook_execution": "passed in fresh local Python process; each code cell executed with IPython-style display capture",
+  "code_cells_executed": 73,
+  "figures_rendered": 11,
+  "network_connections_attempted": 0,
+  "original_group_modules_unchanged": 11,
+  "pipeline_modules_integrated": 36,
+  "portable_bundle_effects_reproduced": 4,
+  "focused_tests_passed": 34,
+  "all_notebook_cells_compile": true,
+  "all_python_files_parse": true,
+  "elapsed_seconds": 8.01,
+  "not_executed": [
+    "hosted Google Colab runtime and live Drive mount",
+    "original group analyses requiring unavailable raw inputs",
+    "new archive downloads",
+    "Groq requests",
+    "full real-data model refits"
+  ],
+  "runtime_note": "Local validation used the existing project Python 3.12 environment; no claim of hosted Colab execution.",
+  "group_definition_equivalence_tests_passed": 8,
+  "support_module_import_checks_passed": 37,
+  "original_group_notebook_calculations_unchanged": 53,
+  "group_aligned_actual_data_remeasurement": "not run: raw author mappings and original monthly inputs unavailable",
+  "saved_bundle_estimates_reinterpreted": false,
+  "part3_interests": {
+    "default_notebook_execution": "passed in a fresh local Python process with nbclient (whole notebook, default switches); Part III drew 10 figures and made no network requests",
+    "packaged_table_checks": "saved.load() verified 21 tables against SHA-256; saved.validate() passed 8 cross-table checks",
+    "who_stays_recompute": "segments.run() on the group's Drive inputs reproduced all 8 reported tables exactly (max difference 0) and k = 6",
+    "who_joins_code": "joining.run() functions reproduced the Adroit scripts (join_model.py, gain_test.py) on synthetic panel data; max absolute difference 6e-5 (liblinear numerical noise)",
+    "not_executed": [
+      "hosted Google Colab runtime",
+      "who-joins recompute on the real 1-in-50 panel (panel months are on Adroit)",
+      "gain test on real data",
+      "panel downloads"
+    ],
+    "group_modules_unchanged": true
+  },
+  "part4_bubbles": {
+    "default_notebook_execution": "passed in a fresh local Python process with nbclient (whole notebook; group and Part III recompute branches off); 91 code cells, no errors; Part IV drew 7 figures and made no network requests",
+    "packaged_table_checks": "saved.load() verified 23 tables against SHA-256; saved.validate() passed 10 cross-table checks",
+    "recompute": "RUN_BUBBLE_ANALYSES on the group's crypto_feas inputs (original Step 5 files of 28 Nov 2026) reproduced all 23 tables (max difference 4e-16)",
+    "group_definition_check": "peak-window labels equal placebo.split_existing for all 1,076,333 authors in the three windows",
+    "tests": "6 focused tests passed (bubbles/tests)",
+    "scan_code": "scan SQL tested on local parquet; full analyses run on a mock scan built from step5_hist",
+    "not_executed": [
+      "hosted Google Colab runtime",
+      "the Reddit-wide scan on Arctic Shift",
+      "full analyses on real scan data"
+    ],
+    "group_modules_unchanged": true
+  }
+}

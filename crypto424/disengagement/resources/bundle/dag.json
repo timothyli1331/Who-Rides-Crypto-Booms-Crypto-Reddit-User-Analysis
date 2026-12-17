@@ -1,0 +1,189 @@
+{
+  "source": "User hand-drawn DAG and subsequent metric/timing answers; not learned from data",
+  "strong_meaning": "User confidence only, not effect magnitude or numerical model weights",
+  "nodes": {
+    "entry_market": {
+      "label": "Entry market conditions\npre-entry rally / calm",
+      "position": [
+        0.12,
+        0.88
+      ]
+    },
+    "price_history": {
+      "label": "Price history before t\nwithin days 0\u201330",
+      "position": [
+        0.45,
+        0.88
+      ]
+    },
+    "initial_sentiment": {
+      "label": "Initial contribution\nsentiment",
+      "position": [
+        0.12,
+        0.62
+      ]
+    },
+    "initial_context": {
+      "label": "Initial posting context\nhour + preceding-hour authors",
+      "position": [
+        0.44,
+        0.62
+      ]
+    },
+    "later_context": {
+      "label": "Later posting context at t\nonly prices already observed",
+      "position": [
+        0.79,
+        0.88
+      ]
+    },
+    "prior_reddit": {
+      "label": "Prior Reddit experience\n90-day lookback",
+      "position": [
+        0.12,
+        0.22
+      ]
+    },
+    "early_before": {
+      "label": "Early activity before reply\ndescriptive; timing-sensitive",
+      "position": [
+        0.44,
+        0.38
+      ]
+    },
+    "reaction": {
+      "label": "Reaction to initial\ncontributions: first 72h",
+      "position": [
+        0.73,
+        0.59
+      ]
+    },
+    "early_after": {
+      "label": "Participation days 3\u201330\nafter 72h reaction window",
+      "position": [
+        0.73,
+        0.3
+      ]
+    },
+    "inactivity": {
+      "label": "First 90-day gap\nwithin follow-up",
+      "position": [
+        0.94,
+        0.1
+      ]
+    }
+  },
+  "edges": [
+    {
+      "source": "entry_market",
+      "target": "price_history",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "entry_market",
+      "target": "initial_sentiment",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "initial_sentiment",
+      "target": "reaction",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "prior_reddit",
+      "target": "inactivity",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "reaction",
+      "target": "inactivity",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "price_history",
+      "target": "later_context",
+      "confidence": "strong",
+      "provenance": "user; temporally restricted by latest answer"
+    },
+    {
+      "source": "entry_market",
+      "target": "initial_context",
+      "confidence": "strong",
+      "provenance": "user"
+    },
+    {
+      "source": "entry_market",
+      "target": "later_context",
+      "confidence": "strong",
+      "provenance": "user; context split"
+    },
+    {
+      "source": "prior_reddit",
+      "target": "initial_sentiment",
+      "confidence": "other",
+      "provenance": "user sketch"
+    },
+    {
+      "source": "initial_context",
+      "target": "reaction",
+      "confidence": "other",
+      "provenance": "user sketch"
+    },
+    {
+      "source": "initial_context",
+      "target": "inactivity",
+      "confidence": "other",
+      "provenance": "user sketch"
+    },
+    {
+      "source": "later_context",
+      "target": "inactivity",
+      "confidence": "other",
+      "provenance": "user sketch; context split"
+    },
+    {
+      "source": "early_before",
+      "target": "reaction",
+      "confidence": "other",
+      "provenance": "user sketch; temporal split"
+    },
+    {
+      "source": "early_before",
+      "target": "inactivity",
+      "confidence": "other",
+      "provenance": "user sketch; temporal split"
+    },
+    {
+      "source": "reaction",
+      "target": "early_after",
+      "confidence": "proposed",
+      "provenance": "assistant timing improvement"
+    },
+    {
+      "source": "early_after",
+      "target": "inactivity",
+      "confidence": "proposed",
+      "provenance": "assistant timing improvement"
+    }
+  ],
+  "topological_order": [
+    "early_before",
+    "prior_reddit",
+    "entry_market",
+    "initial_context",
+    "initial_sentiment",
+    "reaction",
+    "early_after",
+    "price_history",
+    "later_context",
+    "inactivity"
+  ],
+  "timing": "No full future-30-day price summary points to initial posting context. For each later contribution t, only prices before t may explain its context.",
+  "caution": "Aggregated first72h activity and replies can feed back. The early_before node is descriptive and is not automatically an admissible baseline control.",
+  "identification_approved": false
+}

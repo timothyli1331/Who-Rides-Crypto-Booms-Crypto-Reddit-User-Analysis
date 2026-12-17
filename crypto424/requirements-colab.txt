@@ -1,0 +1,21 @@
+# Default Part II presentation: already available in a normal Colab runtime.
+numpy
+pandas
+matplotlib
+ipython
+
+# Optional group analysis / raw-data preparation / forest refits.
+scipy
+scikit-learn
+statsmodels
+patsy
+pyarrow
+duckdb
+huggingface_hub
+fsspec
+pyyaml
+vaderSentiment==3.3.2
+yfinance
+
+# Notebook validation outside Colab (not required to read the saved results).
+nbformat

@@ -1,0 +1,33 @@
+{
+  "subreddits": [
+    "bitcoin",
+    "cryptocurrency",
+    "ethtrader",
+    "btc",
+    "bitcoinmarkets",
+    "ethereum",
+    "ripple",
+    "dogecoin",
+    "litecoin",
+    "monero"
+  ],
+  "start_inclusive": "2015-01-01",
+  "stop_exclusive": "2019-01-01",
+  "metric": "contributions",
+  "candidate_count": 140,
+  "candidate_pool": "Existing research list plus explicit historical-community supplements; see candidate_subreddits.json",
+  "excluded_from_tracking": [
+    "buttcoin"
+  ],
+  "ranking_csv": "data/reference/historical_subreddit_ranking/961b5e5c53b68d2a/ranking.csv",
+  "source": "https://arctic-shift.photon-reddit.com/api/time_series",
+  "source_documentation": "https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md",
+  "retrieved_utc": "2026-11-28T05:05:06.350513+00:00",
+  "limitations": [
+    "Observed archived activity, not verified complete historical Reddit activity.",
+    "Empty successful series count as zero observed activity and are recorded in response_audit.csv.",
+    "Counts include bots/deleted authors; no human-only activity claim.",
+    "Ranking is within the candidate pool, not every crypto-related subreddit.",
+    "Newcomer and cohort caches from the old tracked list must be rebuilt."
+  ]
+}

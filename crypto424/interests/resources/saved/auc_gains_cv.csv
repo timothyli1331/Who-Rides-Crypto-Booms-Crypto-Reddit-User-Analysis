@@ -1,0 +1,5 @@
+baseline,richer,auc_gain,ci_low,ci_high
+Activity only,Segment + activity,0.005,0.002,0.006
+Activity only,Interest profile (L1 logistic),0.034,0.028,0.041
+Activity only,Interest profile (boosted trees),0.03,0.025,0.035
+Segment + activity,Interest profile (L1 logistic),0.029,0.024,0.036

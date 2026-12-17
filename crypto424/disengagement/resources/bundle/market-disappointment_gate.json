@@ -1,0 +1,66 @@
+{
+  "method": "Prespecified group average treatment effects (grouped CATE/GATE)",
+  "moderator": "prior_active_days over the 90-day pre-entry lookback",
+  "groups": [
+    "0",
+    "1\u20137",
+    "8\u201330",
+    "31+"
+  ],
+  "estimation": "Mean cross-fitted AIPW score within baseline-defined group",
+  "interpretation": "Exploratory conditional adjusted risk differences; causal interpretation requires identification assumptions.",
+  "individual_cate_model": false,
+  "automatic_subgroup_search": false,
+  "simultaneous_inference": false,
+  "warning": "Group differences are not established effect heterogeneity; intervals are pointwise diagnostics and depend on adequate cluster counts. Shared market trajectories require stronger dependence-aware inference; intervals withheld.",
+  "groups_results": [
+    {
+      "prior_experience_group": "0 active days",
+      "users": 1127,
+      "treated": 834,
+      "comparison": 293,
+      "status": "estimated_exploratory",
+      "conditional_risk_difference": -0.06630306179800911,
+      "conditional_difference_percentage_points": -6.630306179800911,
+      "calendar_week_clusters": 27,
+      "cluster_ci95_pointwise_diagnostic": null,
+      "clipped_users": 781
+    },
+    {
+      "prior_experience_group": "1\u20137 active days",
+      "users": 2004,
+      "treated": 1485,
+      "comparison": 519,
+      "status": "estimated_exploratory",
+      "conditional_risk_difference": 0.06047764444646413,
+      "conditional_difference_percentage_points": 6.047764444646413,
+      "calendar_week_clusters": 27,
+      "cluster_ci95_pointwise_diagnostic": null,
+      "clipped_users": 1352
+    },
+    {
+      "prior_experience_group": "8\u201330 active days",
+      "users": 1479,
+      "treated": 1074,
+      "comparison": 405,
+      "status": "estimated_exploratory",
+      "conditional_risk_difference": 0.08387869722794762,
+      "conditional_difference_percentage_points": 8.387869722794763,
+      "calendar_week_clusters": 27,
+      "cluster_ci95_pointwise_diagnostic": null,
+      "clipped_users": 968
+    },
+    {
+      "prior_experience_group": "31+ active days",
+      "users": 1342,
+      "treated": 985,
+      "comparison": 357,
+      "status": "estimated_exploratory",
+      "conditional_risk_difference": 0.11799427828926493,
+      "conditional_difference_percentage_points": 11.799427828926493,
+      "calendar_week_clusters": 27,
+      "cluster_ci95_pointwise_diagnostic": null,
+      "clipped_users": 807
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "unique_users": 5952,
+  "sampled_rows_before_deduplication": 6000,
+  "repeat_authors_excluded": 48,
+  "included_months": [
+    "2017-11",
+    "2017-12",
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04"
+  ],
+  "by_month": {
+    "2017-11": 1000,
+    "2017-12": 1000,
+    "2018-01": 1000,
+    "2018-02": 999,
+    "2018-03": 987,
+    "2018-04": 966
+  },
+  "table_sha256": "d0ecfd94b8414a84c4631ccbd9aff4bef7f312c26da2affefc7442fabd644bc8",
+  "subreddit": "bitcoin",
+  "lookback_days": 90,
+  "followup_days": 120,
+  "seed": 424,
+  "source_dataset": "open-index/arctic",
+  "source_revision": "da567f9441c5a7ebf02d13eeeaa020b11f321f8d",
+  "newcomer_definition": "No observed target contribution from cohort-month start minus90 days through first contribution in that month. At least90 days, not first-ever membership.",
+  "rolling_events": 4855,
+  "returned_after_first_gap": 132,
+  "experience_counts": {
+    "0 active days": 1127,
+    "1\u20137 active days": 2004,
+    "8\u201330 active days": 1479,
+    "31+ active days": 1342
+  }
+}

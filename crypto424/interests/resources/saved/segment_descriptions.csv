@@ -1,0 +1,7 @@
+seg_id,name,users,top clusters (share),most over-represented (lift)
+0,Personal finance,466,Personal finance & investing 41%; World news & science 4%; AskReddit & Q&A 4%; Programming 3%,"Personal finance & investing ×10.6; Food, DIY & outdoors ×1.3; Apple & gadgets ×1.3"
+1,Front page & AskReddit,1788,AskReddit & Q&A 18%; Viral & feel-good images 11%; Front-page humour & videos 8%; Memes & ironic humour 4%,AskReddit & Q&A ×2.7; Viral & feel-good images ×2.4; Memes & ironic humour ×2.3
+2,US sports,572,US sports 54%; AskReddit & Q&A 3%; US news & politics 3%; Viral & feel-good images 2%,"US sports ×10.6; Fitness, MMA & Joe Rogan ×1.1; Viral & feel-good images ×0.5"
+3,News & politics,1210,US news & politics 26%; World news & science 16%; Viral & feel-good images 5%; AskReddit & Q&A 4%,US news & politics ×4.3; World news & science ×3.3; Pics & IAmA ×1.5
+4,Broad hobbies & gaming,2377,"Europe & travel 7%; PC building & VR 6%; UK, Australia & soccer 5%; Drugs & cannabis 5%","Europe & travel ×2.0; UK, Australia & soccer ×2.0; MMOs & card games ×1.8"
+5,Competitive shooters,378,Competitive shooters & streaming 50%; PC building & VR 4%; MMOs & card games 4%; Console games 3%,Competitive shooters & streaming ×13.4; General PC gaming ×1.7; Console games ×1.5

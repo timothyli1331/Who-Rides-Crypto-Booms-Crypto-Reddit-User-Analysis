@@ -1,0 +1,112 @@
+{
+  "method": "Cross-fitted augmented inverse probability weighting (AIPW)",
+  "interpretation": "Adjusted average risk difference; ATE only under consistency, conditional exchangeability and positivity. Identification not approved.",
+  "estimand": "E[Y(1)-Y(0)] in the retained complete-case population under identification assumptions",
+  "cate_estimated": true,
+  "outcome": "disengaged90_by_horizon",
+  "controls": [
+    "prior_reddit_comments",
+    "prior_reddit_posts",
+    "prior_active_days",
+    "prior_subreddits",
+    "prior_other_crypto_events",
+    "entry_weekday_sin",
+    "entry_weekday_cos",
+    "entry_day_index"
+  ],
+  "omitted_baseline_controls": [
+    "initial_sentiment",
+    "entry_hour_sin",
+    "entry_hour_cos",
+    "initial_is_submission",
+    "prior30d_return",
+    "prior_hour_distinct_authors"
+  ],
+  "n": 3159,
+  "input_users": 5952,
+  "excluded_incomplete": 2793,
+  "treated_users": 2123,
+  "comparison_users": 1036,
+  "unadjusted_risk_treated": 0.7946302402260952,
+  "unadjusted_risk_comparison": 0.8262548262548263,
+  "adjusted_risk_difference": 0.19220288574645172,
+  "adjusted_risk_difference_percentage_points": 19.220288574645174,
+  "iid_se_diagnostic_only": 0.07838337490932432,
+  "calendar_week_clusters": 20,
+  "calendar_cluster_se_diagnostic_only": 0.13263411363179264,
+  "parameters": {
+    "folds": 5,
+    "seed": 424,
+    "crossfit_split": "entry-week grouped",
+    "propensity": "RandomForestClassifier",
+    "outcome_models": "Separate RandomForestRegressor per treatment arm",
+    "n_estimators": 200,
+    "min_samples_leaf": 10,
+    "max_features": 0.8,
+    "n_jobs": 1,
+    "propensity_clip": 0.025,
+    "automatic_trimming": false,
+    "sample_weighting": false
+  },
+  "overlap": {
+    "raw_propensity_quantiles": {
+      "0": 0.0,
+      "0.01": 0.0,
+      "0.1": 0.0,
+      "0.5": 0.9990000000000001,
+      "0.9": 1.0,
+      "0.99": 1.0,
+      "1": 1.0
+    },
+    "clipped_users": 2523,
+    "raw_propensity_outside_0p1_0p9": 2615
+  },
+  "limitations": [
+    "Unobserved motivation, topic, contribution quality and holdings can confound treatment and inactivity.",
+    "Few entry-week clusters do not support reliable clustered intervals.",
+    "Propensity clipping stabilizes weights but can introduce bias; inspect overlap before interpreting estimates.",
+    "AIPW estimates can lie outside [-1,1] in finite samples; results are not clipped to look plausible.",
+    "Total regime contrast among observed entrants; entrant composition, selection into joining and shared calendar shocks remain confounded. Prior activity can itself reflect the rally, so this baseline-adjusted contrast is not an unconditional total market effect.",
+    "Preceding-hour traffic omitted; cross-fitting holds entry weeks together but does not remove hidden calendar confounding.",
+    "Market exposures shared by entry date and overlapping 30-day windows; no reliable market-shock confidence interval or causal identification is supplied."
+  ],
+  "exposure_definition": {
+    "hypothesis": "rally-vs-calm",
+    "contrast": "Rally prior-30-day BTC return >=30%; calm between -10% and +10%, inclusive. Prior completed daily closes; other regimes excluded.",
+    "outcome_definition": "First qualifying rolling 90-day gap confirmed by entry+120d (original outcome)",
+    "controls": [
+      "prior_reddit_comments",
+      "prior_reddit_posts",
+      "prior_active_days",
+      "prior_subreddits",
+      "prior_other_crypto_events",
+      "entry_weekday_sin",
+      "entry_weekday_cos",
+      "entry_day_index"
+    ],
+    "omitted_traffic": true,
+    "caution": "Total regime contrast among observed entrants; entrant composition, selection into joining and shared calendar shocks remain confounded. Prior activity can itself reflect the rally, so this baseline-adjusted contrast is not an unconditional total market effect.",
+    "new_reddit_scans": 0,
+    "llm_calls": 0,
+    "effect_direction": "Positive = higher subsequent inactivity for T=1",
+    "market_interpretation": "Observational adjusted contrast; no exogenous market shock identified"
+  },
+  "input_provenance": {
+    "snapshot": "[local path omitted] 424 Final Project/data/causal/expansion_12000_v1/completed_snapshot/combined_analysis_table.parquet",
+    "snapshot_sha256": "d0ecfd94b8414a84c4631ccbd9aff4bef7f312c26da2affefc7442fabd644bc8",
+    "analysis_inputs_sha256": "e1f26f2fa38e9193e5924b57b5d8e8b7db9be8a1218059a9369df35c0fd48415",
+    "implementation_sha256": "1130776d5e1591a7c8e88110fa8d24fc92cab47b4e1a3deb165fc3e5d12476fd",
+    "estimator_sha256": "4aebb52b069c7322102d798ca16841e42ed0bde8bcbea2546234a8c9990f35ef"
+  },
+  "classification_counts": {
+    "classified": 3159,
+    "excluded_other_or_missing_regime": 2793
+  },
+  "entry_week_ci95_insufficient_for_shared_market": [
+    -0.06775997697186187,
+    0.4521657484647653
+  ],
+  "cluster_ci95": null,
+  "grouped_cate_estimated": true,
+  "individual_cate_estimated": false
+}

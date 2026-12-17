@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "created_utc": "2026-12-10T17:41:28.163211+00:00",
+  "source_snapshot_sha256": "d0ecfd94b8414a84c4631ccbd9aff4bef7f312c26da2affefc7442fabd644bc8",
+  "models_refitted": false,
+  "scope": "Frozen final contribution-disengagement study; excludes social-profile analysis and raw text",
+  "privacy": "No user identifiers, authors, private lookups or contribution text. Week-level timing and numeric predictions remain row-level research artifacts, not a formal privacy guarantee.",
+  "source_outputs": {
+    "no-reply": {
+      "source_result": "reports/community_binary/completed_tonight_no-reply/ate_diagnostic.json",
+      "source_result_sha256": "2b97929d84f77f44e3d196ee5b52ecc3568b3c917ef3e0f588ba5e6170314d5c",
+      "source_prediction_sha256": "67c2ba75e15cec9bbeb7405bbdfc8d4e7014e61dc8632361427a0e1eac7ad2c6"
+    },
+    "vader-negative": {
+      "source_result": "reports/dag_hypotheses/completed_snapshot/vader-negative/ate_diagnostic.json",
+      "source_result_sha256": "178e1c9666ea2678080810a51607d8f8d41715f3357099563f455b9258a889fb",
+      "source_prediction_sha256": "16ba5a9544efe22cd659064bfb0cfd8af48da30c395ddfa47157f4bb8b14cde6"
+    },
+    "market-disappointment": {
+      "source_result": "reports/dag_hypotheses/completed_snapshot/market-disappointment/ate_diagnostic.json",
+      "source_result_sha256": "98ce23332824d8e04742767f9af0ef53c92603c1a55b63d79419caf7f6e7dffb",
+      "source_prediction_sha256": "5d5837d4dbe5ef259ed51cab723e8ee5d91edf8e4aab071263b72a38c90f9b44"
+    },
+    "rally-vs-calm": {
+      "source_result": "reports/dag_hypotheses/completed_snapshot/rally-vs-calm/ate_diagnostic.json",
+      "source_result_sha256": "dc18876694eec4b9b1ba49a43dc77d492ffd4e470c5dfd5c2139b5ccf6d06e38",
+      "source_prediction_sha256": "3aaabef36e634cbb0e543bad030b980f6b61b7699b920c7167bd4f50c1b76a7f"
+    }
+  },
+  "files_sha256": {
+    "cohort.json": "f003186bcb1b423855a66eec062179beab45951427658ab0297533a5baccafd9",
+    "dag.json": "dd1186b7f24ee502cc428116c403eade2c4278d30202433a546ac69baa7a1e32",
+    "judge_pilot.json": "3d32a709ad36e338ed00fcdf8d81c0e43fe2db56a74252eaa8f2016e63550c1e",
+    "market-disappointment_calendar.csv": "2c7892fcb36d9b1d4a06329ac677b1421b06c2d594403b6d2265aa86a3e84fa4",
+    "market-disappointment_gate.json": "38d4ba7d8a83d286265d60bd2d6cc5e075d791c01f76e4cbc7285304156fadfc",
+    "market-disappointment_predictions.csv": "b6e11a6ff3202440b702e4037a0f5d69ddb87b733a90111017ffceab962fa8b0",
+    "market-disappointment_result.json": "fcbc211a4f20fc548b087c01380319076d3e98b4f1db8865324ea62f919749f6",
+    "no-reply_calendar.csv": "61038822075060d088968e42c95b5c3631f167b5635ba36c01ec0af50c2fb0f3",
+    "no-reply_gate.json": "8c5f3a125e05d795db3cd79706493c4f581888b82c49faa17c9df5f2aa900f58",
+    "no-reply_predictions.csv": "5e0e417eaabd8d80a7430384f92bd149cf668ba3596b257545a081590c8f8dfe",
+    "no-reply_result.json": "1aff7f61423bac62d4faad72abc3191bd9999d46b0759a9598c32e4b777c167d",
+    "rally-vs-calm_calendar.csv": "854817eb0b9c8a12eaf8f7b99be426cf82c35bff7d6b0a74931a879bb386f1ac",
+    "rally-vs-calm_gate.json": "c7ba74d6e5775e69dc81e50436696f877f5f88272aab71374e0a9297a757ab78",
+    "rally-vs-calm_predictions.csv": "6eeba7a8f2413f5a63d3f1d27edddf82ba9d82ec540af008e3ecaad4d85d06f0",
+    "rally-vs-calm_result.json": "12dbbc67f80acbafaf6d3a5e52354005418584003a25c014952e604ce6be57d2",
+    "vader-negative_calendar.csv": "f6b2d0b0ae598db83d4d8d080f425a9b2a928fbf29816d4f09f065c85a0b0c3b",
+    "vader-negative_gate.json": "ce82b924544953fe719c92c923f63b84491b4c4379111498421a91b3f515ed40",
+    "vader-negative_predictions.csv": "73c207af8b9a651dcfdc646a39af26c3a98197283df26b6c910e11e0f1adb3eb",
+    "vader-negative_result.json": "ce0274be0748d7a05fd55c814b82eefa4aca727cfe73fb048e4ea068041c0ca5"
+  }
+}
